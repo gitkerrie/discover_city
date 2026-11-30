@@ -1794,6 +1794,108 @@ Object.assign(foodDishMedia, {
   ]
 });
 
+// Regional dishes use the same-dish photographs credited below, not claims of local photography.
+const newNorthernCities = [
+  {
+    id: 44, slug: 'xinzhou', name: '忻州', province: '山西', group: '宝藏', coordinates: [112.7342, 38.4167],
+    tagline: '莜面窝窝与热汤醋香，铺开晋北杂粮餐桌。',
+    description: '忻州连接五台山与晋北杂粮产区，莜面栲栳栳是认识当地饮食的好入口。本页搭配刀削面、过油肉与羊杂汤，介绍在忻州也能品尝的山西区域风味，并不将这些菜的起源都归于忻州。定襄蒸肉、原平锅魁和保德碗托值得在周边县市继续探访。',
+    flavorTags: ['晋北杂粮', '面香醋香', '热汤家常'],
+    dishes: [
+      { name: '莜面栲栳栳', description: '莜面推成薄片卷成筒，立排笼中蒸熟，搭配蔬菜或肉卤，谷香浓郁。' },
+      { name: '刀削面', description: '面片削入沸水，边薄心厚，配不同浇头与山西醋，口感筋道。' },
+      { name: '过油肉', description: '肉片滑油后与木耳、蔬菜快炒，醋香提味，是山西餐馆常见的区域菜。' },
+      { name: '羊杂汤', description: '羊杂煮成热汤，配葱花、香菜等调味，体现晋北浓香扎实的家常风味。' }
+    ],
+    tip: '莜面趁热蘸卤吃，醋按口味逐量添加；去定襄、原平或保德时再深入寻找县域小吃。'
+  },
+  {
+    id: 45, slug: 'hohhot', name: '呼和浩特', province: '内蒙古', group: '经典', coordinates: [111.7492, 40.8426],
+    tagline: '羊肉烧麦、咸奶茶与炒米，让青城早餐有了草原的香气。',
+    description: '呼和浩特的餐桌连接老城茶馆与草原饮食传统。薄皮烧麦包入羊肉，蒙古奶茶搭配炒米，莜面窝窝则带来当地也常见的谷物风味。手把肉、焙子与奶食是继续探索青城的其他线索；本页图片中奶茶与炒米摄于呼和浩特以北的草原。',
+    flavorTags: ['羊肉烧麦', '草原奶茶', '谷物香气'],
+    dishes: [
+      { name: '羊肉烧麦', description: '薄面皮收成花口，包入羊肉、葱姜等馅料，蒸熟后鲜香饱满，常配茶食用。' },
+      { name: '蒙古奶茶', description: '茶汤加入奶调煮，常见咸口，可搭配炒米与奶食，具体做法随店家变化。' },
+      { name: '炒米', description: '谷物经加工炒制后香脆，可加入奶茶浸润，也能搭配其他奶食一起品尝。' },
+      { name: '莜面窝窝', description: '莜面卷成小筒蒸熟，配卤汁或蔬菜，体现当地餐桌上的杂粮传统。' }
+    ],
+    tip: '早晨到老城尝烧麦，奶茶先询问咸甜口味；炒米少量加入，感受脆香到柔软的变化。'
+  },
+  {
+    id: 46, slug: 'hefei', name: '合肥', province: '安徽', group: '宝藏', coordinates: [117.2272, 31.8206],
+    tagline: '小笼汤汁与红烧浓香，走进庐州的日常餐桌。',
+    description: '合肥餐桌汇聚安徽各地风味，也有老字号面点与家常菜的烟火气。本页从小笼包、红烧肉、粉蒸肉和酒酿元宵介绍当地可见的餐饮类型，采用同菜示意图，不冒充特定老店出品。三河米饺、庐州烤鸭、肥西老母鸡汤与合肥传统糕点，则留给进一步的地方风味探索。',
+    flavorTags: ['庐州面点', '浓香家常', '米食甜香'],
+    dishes: [
+      { name: '小笼包', description: '薄皮包住肉馅与汤汁，蒸熟后先小口尝汤；合肥老字号也有自己的小笼做法。' },
+      { name: '红烧肉', description: '猪肉以酱汁慢烧至软糯，咸甜浓香，是当地餐馆可见的家常大菜。' },
+      { name: '粉蒸肉', description: '肉片裹上调味米粉蒸熟，米香吸收肉汁，口感柔软丰厚。' },
+      { name: '酒酿元宵', description: '小元宵与酒酿煮成甜汤，可搭配赤豆，温润米香适合为一餐收尾。' }
+    ],
+    tip: '小笼包注意烫口，正餐荤菜适合分享；另安排三河古镇或地方老店，寻找米饺与烤鸭等更具地方性的味道。'
+  }
+];
+foodCitiesData.push(...newNorthernCities);
+Object.assign(foodCitiesEnglish, {
+  xinzhou: {
+    name: 'Xinzhou', province: 'Shanxi', tagline: 'Oat rolls, warming broth, and vinegar introduce northern Shanxi grain traditions.',
+    description: 'Xinzhou connects Mount Wutai with northern Shanxi grain-growing country. Honeycomb oat rolls introduce its food traditions, while knife-cut noodles, guoyourou, and mutton offal soup represent regional Shanxi dishes also enjoyed here, not claims of exclusive local origin. Dingxiang steamed meat, Yuanping guokui, and Baode buckwheat bowls reward further exploration.',
+    flavorTags: ['Northern Shanxi grains', 'Noodles and vinegar', 'Warming home cooking'],
+    dishes: [
+      { name: 'Honeycomb Oat Rolls', description: 'Thin oat dough is rolled into upright tubes and steamed, then paired with vegetable or meat sauces.' },
+      { name: 'Knife-Cut Noodles', description: 'Dough is shaved into boiling water for thick-centered, thin-edged noodles, served with toppings and vinegar.' },
+      { name: 'Guoyourou Pork', description: 'Tender pork slices are quickly stir-fried with wood ear and vegetables, with vinegar lifting this regional Shanxi dish.' },
+      { name: 'Mutton Offal Soup', description: 'A warming offal broth seasoned with herbs reflects the hearty side of northern Shanxi home cooking.' }
+    ], tip: 'Eat oat rolls hot, add vinegar gradually, and explore Dingxiang, Yuanping, or Baode for their distinct county specialties.'
+  },
+  hohhot: {
+    name: 'Hohhot', province: 'Inner Mongolia', tagline: 'Mutton shaomai, savory milk tea, and toasted millet bring grassland aromas to breakfast.',
+    description: 'Hohhot connects old-town tea houses with grassland food traditions. Thin-wrapped mutton shaomai meets Mongolian milk tea and toasted millet, while steamed oat rolls add a grain-based contrast. Hand-served mutton, beizi breads, and dairy foods invite further discovery. The milk tea and millet photographs were taken on grassland north of Hohhot.',
+    flavorTags: ['Mutton shaomai', 'Grassland milk tea', 'Toasted grains'],
+    dishes: [
+      { name: 'Mutton Shaomai', description: 'Flower-topped thin wrappers hold aromatic mutton, scallion, and ginger filling, commonly accompanied by tea.' },
+      { name: 'Mongolian Milk Tea', description: 'Tea is simmered with milk, often with salt, and served alongside millet or dairy foods; recipes vary.' },
+      { name: 'Toasted Millet', description: 'Processed, toasted grain adds a crisp aroma and softens when soaked in milk tea.' },
+      { name: 'Steamed Oat Rolls', description: 'Small tubes of oat dough are steamed and paired with sauces or vegetables, showing another local grain tradition.' }
+    ], tip: 'Try shaomai in the old town in the morning, ask whether milk tea is savory or sweet, and add millet a little at a time.'
+  },
+  hefei: {
+    name: 'Hefei', province: 'Anhui', tagline: 'Soup dumplings and rich braises open a window onto everyday Luzhou dining.',
+    description: 'Hefei gathers flavors from across Anhui alongside established restaurants and everyday snacks. Soup dumplings, red-braised pork, rice-powder pork, and jiuniang rice balls introduce dishes found on local tables. Same-dish illustrative photographs do not claim to show a particular Hefei restaurant. Sanhe rice dumplings, Luzhou roast duck, Feixi hen soup, and traditional pastries invite deeper local exploration.',
+    flavorTags: ['Luzhou dumplings', 'Rich home cooking', 'Sweet rice aromas'],
+    dishes: [
+      { name: 'Soup Dumplings', description: 'Thin wrappers hold meat and hot broth; Hefei established restaurants have their own versions of this shared regional dish.' },
+      { name: 'Red-Braised Pork', description: 'Pork slowly cooks in savory-sweet sauce until tender, a familiar restaurant and home-style dish.' },
+      { name: 'Steamed Pork with Rice Powder', description: 'Seasoned rice powder coats pork and absorbs its juices during steaming for a soft, fragrant dish.' },
+      { name: 'Jiuniang Rice Balls', description: 'Small glutinous rice balls simmer in sweet fermented-rice soup, sometimes with red beans, for a warming finish.' }
+    ], tip: 'Take care with hot dumpling broth, share rich dishes, and make a separate stop for Sanhe rice dumplings or local roast duck.'
+  }
+});
+function representativeDish(media, chinese, english) {
+  return { ...media, imageAlt: { zh: `${chinese}（同菜示意，非本城拍摄）`, en: `${english}, representative photograph not taken in this city` } };
+}
+Object.assign(foodDishMedia, {
+  xinzhou: [
+    commonsDish('oat-rolls', '莜面栲栳栳同菜示意，原图摄于北京', 'Representative oat rolls photographed in Beijing', 'N509FZ', 'CC BY-SA 4.0', 'Oat noodle rolls served in Beijing (20170406174236).jpg', 'https://upload.wikimedia.org/wikipedia/commons/8/8d/Oat_noodle_rolls_served_in_Beijing_%2820170406174236%29.jpg'),
+    representativeDish(foodDishMedia.taiyuan[1], '刀削面', 'Knife-cut noodles'),
+    representativeDish(foodDishMedia.taiyuan[2], '过油肉', 'Guoyourou pork'),
+    representativeDish(foodDishMedia.taiyuan[3], '羊杂汤', 'Mutton offal soup')
+  ],
+  hohhot: [
+    commonsDish('mutton-shaomai', '内蒙古羊肉烧麦与肚包肉同桌', 'Mutton shaomai with dubaorou in Inner Mongolia', 'Phlins Chen', 'CC BY-SA 4.0', 'Shaomai and Dubaorou in Inner Mongolia.jpg', 'https://upload.wikimedia.org/wikipedia/commons/6/62/Shaomai_and_Dubaorou_in_Inner_Mongolia.jpg'),
+    commonsDish('milk-tea', '呼和浩特以北草原上的奶茶与奶食', 'Milk tea and dairy foods on grassland north of Hohhot', 'Popolon', 'CC BY-SA 4.0', 'Hohhot.Süütei tsai et bonbons.jpg', 'https://upload.wikimedia.org/wikipedia/commons/9/9e/Hohhot.S%C3%BC%C3%BCtei_tsai_et_bonbons.jpg'),
+    commonsDish('toasted-millet', '呼和浩特以北草原上的炒米', 'Toasted millet on grassland north of Hohhot', 'Popolon', 'CC BY-SA 4.0', 'Mongolian Stir-fried millet in Hohhot.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/df/Mongolian_Stir-fried_millet_in_Hohhot.jpg'),
+    commonsDish('oat-rolls', '莜面窝窝同菜示意，原图摄于北京', 'Representative steamed oat rolls photographed in Beijing', 'N509FZ', 'CC BY-SA 4.0', 'Oat noodle rolls served in Beijing (20170406174236).jpg', 'https://upload.wikimedia.org/wikipedia/commons/8/8d/Oat_noodle_rolls_served_in_Beijing_%2820170406174236%29.jpg')
+  ],
+  hefei: [
+    representativeDish(foodDishMedia.shanghai[0], '小笼包，非合肥老字号出品照片', 'Soup dumplings, not a photograph of a Hefei restaurant'),
+    representativeDish(foodDishMedia.shanghai[2], '红烧肉', 'Red-braised pork'),
+    representativeDish(foodDishMedia.jiujiang[1], '粉蒸肉', 'Steamed pork with rice powder'),
+    representativeDish(foodDishMedia.nanjing[3], '赤豆酒酿元宵', 'Jiuniang rice balls with red beans')
+  ]
+});
+
 foodCitiesData.forEach(city => {
   const media = foodDishMedia[city.slug];
   const english = foodCitiesEnglish[city.slug];

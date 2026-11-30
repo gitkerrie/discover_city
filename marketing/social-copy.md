@@ -434,6 +434,36 @@ Alt text: Dalian menzi starch-jelly snack.
 
 Hashtags: #ChinaTravel #FoodTravel #Dalian #TasteChina
 
+## 44. Xinzhou
+
+Xinzhou is a city to taste through Honeycomb Oat Rolls, Knife-Cut Noodles, Guoyourou Pork, and Mutton Offal Soup. Oat rolls, warming broth, and vinegar introduce northern Shanxi grain traditions.
+
+Start here: https://mitaste.com/city/xinzhou/
+
+Alt text: Representative oat rolls photographed in Beijing.
+
+Hashtags: #ChinaTravel #FoodTravel #Xinzhou #TasteChina
+
+## 45. Hohhot
+
+Hohhot is a city to taste through Mutton Shaomai, Mongolian Milk Tea, Toasted Millet, and Steamed Oat Rolls. Mutton shaomai, savory milk tea, and toasted millet bring grassland aromas to breakfast.
+
+Start here: https://mitaste.com/city/hohhot/
+
+Alt text: Mutton shaomai with dubaorou in Inner Mongolia.
+
+Hashtags: #ChinaTravel #FoodTravel #Hohhot #TasteChina
+
+## 46. Hefei
+
+Hefei is a city to taste through Soup Dumplings, Red-Braised Pork, Steamed Pork with Rice Powder, and Jiuniang Rice Balls. Soup dumplings and rich braises open a window onto everyday Luzhou dining.
+
+Start here: https://mitaste.com/city/hefei/
+
+Alt text: Soup dumplings, not a photograph of a Hefei restaurant, representative photograph not taken in this city.
+
+Hashtags: #ChinaTravel #FoodTravel #Hefei #TasteChina
+
 ## Comparison Posts
 
 ### Start with the classics
