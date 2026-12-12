@@ -101,4 +101,10 @@
   <url><loc>https://mitaste.com/zh/city/hohhot/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mitaste.com/city/hefei/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://mitaste.com/zh/city/hefei/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mitaste.com/city/baoding/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mitaste.com/zh/city/baoding/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mitaste.com/city/zibo/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mitaste.com/zh/city/zibo/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mitaste.com/city/zhanjiang/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://mitaste.com/zh/city/zhanjiang/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

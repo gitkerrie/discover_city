@@ -1896,6 +1896,111 @@ Object.assign(foodDishMedia, {
   ]
 });
 
+foodCitiesData.push(
+  {
+    id: 47, slug: 'baoding', name: '保定', province: '河北', group: '宝藏', coordinates: [115.4646,38.874],
+    tagline: "酥火烧夹驴肉，热牛汤浸饼，都是老保定的街巷味道。",
+    description: "保定小吃离不开面饼与肉汤。驴肉火烧适合趁热拿着吃，牛肉罩饼则要等饼吸饱汤汁。老城的蒸包子与山楂糖葫芦也值得一尝。",
+    flavorTags: ["酥饼肉香","热汤浸饼","古城小吃"],
+    dishes: [
+      { name: "驴肉火烧", description: "酥香火烧剖开，夹入切碎的熟驴肉。" },
+      { name: "牛肉罩饼", description: "饼块以热牛肉汤反复浇透，上面码牛肉片，软润入味。" },
+      { name: "蒸包子", description: "面皮包入馅料后入笼蒸熟。老城还可找白运章包子，尝当地的牛肉馅。" },
+      { name: "冰糖葫芦", description: "山楂串起后蘸糖浆，冷却成一层薄脆糖壳，入口酸甜。" }
+    ],
+    tip: "火烧趁热吃，罩饼可以试试搭配糖蒜和辣椒。"
+  },
+  {
+    id: 48, slug: 'zibo', name: '淄博', province: '山东', group: '经典', coordinates: [118.055,36.813],
+    tagline: "小饼卷着烤串和小葱，另一边是周村的薄脆芝麻香。",
+    description: "淄博烧烤吃的是同桌烤串、小饼卷葱的搭配。周村烧饼薄脆，糖醋鲤鱼和煎包则是从鲁菜正餐到早点的两种入口。去博山还可继续找豆腐箱和酥锅。",
+    flavorTags: ["小炉烧烤","周村芝麻香","鲁菜酸甜"],
+    dishes: [
+      { name: "淄博烧烤", description: "烤好的肉串用小饼裹住，加小葱和蘸料后抽出签子一起吃。" },
+      { name: "周村烧饼", description: "圆片烤得薄而脆，表面布满芝麻，掰开时能听见清脆一声。" },
+      { name: "糖醋鲤鱼", description: "鲤鱼改刀后炸至外皮酥脆，再浇上糖醋汁，趁热吃更鲜明。" },
+      { name: "煎包", description: "包子在平锅中加水焖熟，再煎出金黄底壳。博山也有当地的煎包做法。" }
+    ],
+    tip: "烤串配小饼、小葱一起吃。周村烧饼适合单独品尝其薄脆口感。"
+  },
+  {
+    id: 49, slug: 'zhanjiang', name: '湛江', province: '广东', group: '经典', coordinates: [110.3594,21.2707],
+    tagline: "白切鸡的清鲜、炭烤生蚝的香气，连着雷州半岛的海岸。",
+    description: "湛江的海鲜餐桌常用白灼、清蒸和炭烤突出食材本味。生蚝、虾和鲍鱼各有适合的火候，白切鸡则带来海鲜之外的经典粤西滋味。",
+    flavorTags: ["雷州海鲜","白灼清鲜","蒜香炭火"],
+    dishes: [
+      { name: "白切鸡", description: "鸡肉熟后斩件，皮滑肉嫩，湛江吃法常配沙姜蘸料。" },
+      { name: "炭烧生蚝", description: "生蚝带壳上炭火，可加蒜蓉，熟透后仍保有鲜甜汁水。" },
+      { name: "白灼虾", description: "鲜虾短时间煮熟，剥壳后可蘸酱油，突出虾肉鲜甜。" },
+      { name: "蒜蓉蒸鲍鱼", description: "鲍鱼带壳蒸熟，蒜蓉提香，有时垫粉丝吸收鲜汁。" }
+    ],
+    tip: "点海鲜前确认品种、重量和价格，再按食材选白灼、清蒸或炭烤。"
+  }
+);
+
+Object.assign(foodCitiesEnglish, {
+  baoding: {
+    name: "Baoding", province: "Hebei",
+    tagline: "Crisp donkey sandwiches and flatbread soaked in beef broth are everyday tastes of old Baoding.",
+    description: "Baoding street food revolves around wheat breads and savory broths. Try a donkey sandwich straight from the griddle, let the flatbread soak up its beef broth, then look for steamed buns and candied hawthorn.",
+    flavorTags: ["Flaky wheat breads","Beef broth","Old-town snacks"],
+    dishes: [
+      { name: "Donkey Sandwich", description: "A flaky wheat pocket is split and filled with chopped cooked donkey meat." },
+      { name: "Beef Zhaobing", description: "Pieces of flatbread are repeatedly ladled with hot beef broth and topped with sliced beef." },
+      { name: "Steamed Stuffed Buns", description: "Filled wheat buns are steamed until tender. Look for Bai Yunzhang buns to try a local beef-filled version." },
+      { name: "Candied Hawthorn Skewers", description: "Skewered hawthorn is dipped in syrup that sets into a brittle shell around the tart fruit." }
+    ],
+    tip: "Eat the sandwich hot and try sweet pickled garlic or chili with the beef and flatbread."
+  },
+  zibo: {
+    name: "Zibo", province: "Shandong",
+    tagline: "Skewers, scallions, and little pancakes share the table with crisp Zhoucun sesame rounds.",
+    description: "Zibo barbecue brings diners around a grill with small pancakes and scallions. Crisp Zhoucun shaobing, sweet-and-sour carp, and pan-fried buns show other sides of the local table. In Boshan, look for stuffed tofu boxes and suguo braises.",
+    flavorTags: ["Tabletop grilling","Zhoucun sesame","Shandong sweet and sour"],
+    dishes: [
+      { name: "Zibo-Style Barbecue", description: "Wrap the grilled meat in a small pancake with scallions and seasoning, then slide out the skewer." },
+      { name: "Zhoucun Sesame Crisps", description: "Thin rounds coated in sesame are baked until they snap cleanly." },
+      { name: "Sweet-and-Sour Carp", description: "A scored carp is fried until crisp, then finished with a sweet-and-sour glaze." },
+      { name: "Pan-Fried Buns", description: "Filled buns steam in a shallow pan, then crisp on the bottom. Boshan has its own local version." }
+    ],
+    tip: "Try the skewers with a pancake and scallions, then taste Zhoucun shaobing on its own for the crunch."
+  },
+  zhanjiang: {
+    name: "Zhanjiang", province: "Guangdong",
+    tagline: "White-cut chicken and the aroma of charcoal-grilled oysters connect the table to the Leizhou Peninsula.",
+    description: "Zhanjiang seafood is often blanched, steamed, or charcoal-grilled to highlight its natural flavor. Oysters, prawns, and abalone each call for different cooking times. White-cut chicken is a western Guangdong favorite beyond the seafood counter.",
+    flavorTags: ["Leizhou seafood","Light blanching","Garlic and charcoal"],
+    dishes: [
+      { name: "White-Cut Chicken", description: "Poached chicken is chopped into pieces and commonly served with a sand ginger dip in Zhanjiang." },
+      { name: "Charcoal-Grilled Oysters", description: "Oysters cook in their shells over charcoal, often topped with garlic to complement the briny juices." },
+      { name: "Blanched Prawns", description: "Prawns are briefly cooked in hot water and served shell-on, with soy dipping sauce if desired." },
+      { name: "Steamed Abalone with Garlic", description: "Abalone is steamed in its shell with minced garlic, sometimes over glass noodles that soak up the juices." }
+    ],
+    tip: "Confirm the species, weight, and price before choosing whether to have your seafood blanched, steamed, or grilled."
+  }
+});
+
+Object.assign(foodDishMedia, {
+  baoding: [
+    commonsDish("donkey-sandwich", "保定风格驴肉火烧", "Baoding-style donkey sandwich", "N509FZ", "CC BY-SA 4.0", "Donkey sandwich, Baoding style (20160310111719).jpg", "https://upload.wikimedia.org/wikipedia/commons/8/8e/Donkey_sandwich%2C_Baoding_style_%2820160310111719%29.jpg"),
+    commonsDish("beef-zhaobing", "保定牛肉罩饼", "Baoding beef zhaobing", "Air7538", "CC BY-SA 4.0", "保定牛肉罩饼.jpg", "https://upload.wikimedia.org/wikipedia/commons/6/6b/%E4%BF%9D%E5%AE%9A%E7%89%9B%E8%82%89%E7%BD%A9%E9%A5%BC.jpg"),
+    { ...representativeDish(foodDishMedia.yangzhou[1], '蒸包子（扬州拍摄）', 'Steamed stuffed buns photographed in Yangzhou'), slug: 'steamed-buns' },
+    commonsDish("tanghulu", "冰糖葫芦同菜示意，摄于上海", "Representative candied hawthorn photographed in Shanghai", "Zhu Jian", "CC BY 2.0", "Tanghulu-shanghai.jpg", "https://upload.wikimedia.org/wikipedia/commons/5/58/Tanghulu-shanghai.jpg")
+  ],
+  zibo: [
+    commonsDish("zibo-barbecue", "淄博风格烧烤小饼卷串，摄于青岛", "Zibo-style barbecue wrapped in flatbread, photographed in Qingdao", "N509FZ", "CC BY-SA 4.0", "Zibo-style barbecue in Qingdao, wrapped in flatbread (20230428172227).jpg", "https://upload.wikimedia.org/wikipedia/commons/c/ca/Zibo-style_barbecue_in_Qingdao%2C_wrapped_in_flatbread_%2820230428172227%29.jpg"),
+    commonsDish("zhoucun-shaobing", "周村薄脆烧饼", "Thin Zhoucun sesame crisps", "Cartonfox", "CC0 1.0", "周村烧饼 zhoucun shaobing.jpg", "https://upload.wikimedia.org/wikipedia/commons/1/16/%E5%91%A8%E6%9D%91%E7%83%A7%E9%A5%BC_zhoucun_shaobing.jpg"),
+    commonsDish("sweet-sour-carp", "糖醋鲤鱼同菜示意，摄于德州", "Representative sweet-and-sour carp photographed in Dezhou", "Suginami", "CC0 1.0", "糖醋鲤鱼2024（德州）.jpg", "https://upload.wikimedia.org/wikipedia/commons/5/57/%E7%B3%96%E9%86%8B%E9%B2%A4%E9%B1%BC2024%EF%BC%88%E5%BE%B7%E5%B7%9E%EF%BC%89.jpg"),
+    { ...representativeDish(foodDishMedia.suzhou.find(dish => dish.slug === 'suzhou-shengjian'), '苏州拍摄的生煎包，煎包示意', 'Shengjian photographed in Suzhou, an example of pan-fried buns'), slug: 'pan-fried-buns' }
+  ],
+  zhanjiang: [
+    commonsDish("white-cut-chicken", "白切鸡同菜示意，摄于上海", "Representative white-cut chicken photographed in Shanghai", "N509FZ", "CC BY-SA 4.0", "White cut chicken at Xiaoshaoxing, Shanghai (20191113183809).jpg", "https://upload.wikimedia.org/wikipedia/commons/f/fe/White_cut_chicken_at_Xiaoshaoxing%2C_Shanghai_%2820191113183809%29.jpg"),
+    commonsDish("chargrilled-oysters", "蒜蓉炭烤生蚝同菜示意，摄于常州", "Representative garlic-grilled oysters photographed in Changzhou", "Fumikas Sagisavas", "CC0 1.0", "Garlic chargrilled oysters.jpg", "https://upload.wikimedia.org/wikipedia/commons/9/95/Garlic_chargrilled_oysters.jpg"),
+    commonsDish("blanched-prawns", "白灼虾同菜示意，摄于广州", "Representative blanched prawns photographed in Guangzhou", "MeiOLA 2290 WMENSZ", "CC0 1.0", "GD 廣東 Guangdong 廣州 Guangzhou 悅匯城 Yue City Shopping Mall shop 廣州陶陶居 To To Kui Restaurant 美食 cuisine food 白灼蝦 prawn June 2025 R12S 03.jpg", "https://upload.wikimedia.org/wikipedia/commons/c/cb/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E6%82%85%E5%8C%AF%E5%9F%8E_Yue_City_Shopping_Mall_shop_%E5%BB%A3%E5%B7%9E%E9%99%B6%E9%99%B6%E5%B1%85_To_To_Kui_Restaurant_%E7%BE%8E%E9%A3%9F_cuisine_food_%E7%99%BD%E7%81%BC%E8%9D%A6_prawn_June_2025_R12S_03.jpg"),
+    commonsDish("garlic-abalone", "蒜蓉粉丝蒸鲍鱼同菜示意，摄于常州", "Representative steamed garlic abalone photographed in Changzhou", "Fumikas Sagisavas", "CC0 1.0", "Freshippo steamed abalone with vermicelli and garlic paste.jpg", "https://upload.wikimedia.org/wikipedia/commons/1/1d/Freshippo_steamed_abalone_with_vermicelli_and_garlic_paste.jpg")
+  ]
+});
+
 foodCitiesData.forEach(city => {
   const media = foodDishMedia[city.slug];
   const english = foodCitiesEnglish[city.slug];

@@ -464,6 +464,36 @@ Alt text: Soup dumplings, not a photograph of a Hefei restaurant, representative
 
 Hashtags: #ChinaTravel #FoodTravel #Hefei #TasteChina
 
+## 47. Baoding
+
+Baoding is a city to taste through Donkey Sandwich, Beef Zhaobing, Steamed Stuffed Buns, and Candied Hawthorn Skewers. Crisp donkey sandwiches and flatbread soaked in beef broth are everyday tastes of old Baoding.
+
+Start here: https://mitaste.com/city/baoding/
+
+Alt text: Baoding-style donkey sandwich.
+
+Hashtags: #ChinaTravel #FoodTravel #Baoding #TasteChina
+
+## 48. Zibo
+
+Zibo is a city to taste through Zibo-Style Barbecue, Zhoucun Sesame Crisps, Sweet-and-Sour Carp, and Pan-Fried Buns. Skewers, scallions, and little pancakes share the table with crisp Zhoucun sesame rounds.
+
+Start here: https://mitaste.com/city/zibo/
+
+Alt text: Zibo-style barbecue wrapped in flatbread, photographed in Qingdao.
+
+Hashtags: #ChinaTravel #FoodTravel #Zibo #TasteChina
+
+## 49. Zhanjiang
+
+Zhanjiang is a city to taste through White-Cut Chicken, Charcoal-Grilled Oysters, Blanched Prawns, and Steamed Abalone with Garlic. White-cut chicken and the aroma of charcoal-grilled oysters connect the table to the Leizhou Peninsula.
+
+Start here: https://mitaste.com/city/zhanjiang/
+
+Alt text: Representative white-cut chicken photographed in Shanghai.
+
+Hashtags: #ChinaTravel #FoodTravel #Zhanjiang #TasteChina
+
 ## Comparison Posts
 
 ### Start with the classics

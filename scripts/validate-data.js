@@ -63,7 +63,10 @@ const expectedSlugs = [
   'dalian',
   'xinzhou',
   'hohhot',
-  'hefei'
+  'hefei',
+  'baoding',
+  'zibo',
+  'zhanjiang'
 ];
 const allowedLicenses = new Set([
   'CC0 1.0',
@@ -81,7 +84,7 @@ function assert(condition, message) {
 
 async function main() {
   assert(Array.isArray(cities), 'foodCitiesData 必须是数组');
-  assert(cities.length === 46, `应有 46 座城市，实际为 ${cities.length}`);
+  assert(cities.length === 49, `应有 49 座城市，实际为 ${cities.length}`);
 
   const ids = new Set();
   const slugs = new Set();
